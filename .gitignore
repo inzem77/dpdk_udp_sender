@@ -1,0 +1,22 @@
+# Файлы логов
+*.log
+
+# Файлы баз данных
+.db
+.sqlite
+
+# Другие временные файлы и конфиденциальные данные
+*.tmp
+1/
+*.swp
+*.tar.gz
+*.o
+*.so
+*.autosave
+*.pid
+*.gcno
+*.gcov
+*.gcda
+*.gcno
+asan.log*
+*.data*
